@@ -42,6 +42,14 @@ developer = {
 
 ---
 
+### 🏗️ Architecture Walkthrough
+
+<div align="center">
+  <img src="./architecture-walkthrough.svg" width="100%" alt="Shreesha Gundmi Fintech & Market Intelligence Architecture Walkthrough" />
+</div>
+
+---
+
 ### 🚀 Featured Engineering Projects
 
 <table>
