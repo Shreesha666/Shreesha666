@@ -1,6 +1,6 @@
 <!-- Hero Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=200&section=header&text=Shreesha%20Gundmi&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Python%20%26%20Django%20Developer%20%7C%20Fintech%20%26%20Market%20Intelligence&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Shreesha Gundmi Banner" />
+  <img src="./banner.svg" width="100%" alt="Shreesha Gundmi Banner" />
 </div>
 
 <!-- Animated Typing Tagline -->
@@ -109,11 +109,6 @@ developer = {
 ---
 
 ### 📊 GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Shreesha666&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shreesha666&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Shreesha666&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
